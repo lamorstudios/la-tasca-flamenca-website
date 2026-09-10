@@ -157,7 +157,7 @@ export function LocationDetail({ location }: { location: Location }) {
             {galleryTones.map((tone, i) => (
               <Reveal key={i} delay={i * 0.05}>
                 <Figure
-                  src={`${location.image.replace(/\.[a-z]+$/i, '')}-0${i + 1}.jpg`}
+                  src={`${location.galleryBase ?? location.image.replace(/\.[a-z]+$/i, '')}-0${i + 1}.jpg`}
                   alt={`${location.shortName} — Eindruck ${i + 1}`}
                   tone={tone}
                   ratio="aspect-square"

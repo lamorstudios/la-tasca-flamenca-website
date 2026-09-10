@@ -51,8 +51,10 @@ export interface Location {
   mapsEmbedUrl?: string;
   /** Geokoordinaten für strukturierte Daten */
   geo: { lat: number | null; lng: number | null };
-  /** Bild-Pfad (lokal). Platzhalter, bis echtes Material vorliegt. */
+  /** Haupt-/Hero-Bild (lokal). */
   image: string;
+  /** Basis-Pfad der Standort-Galerie; erzeugt <base>-01…-04 (optional, sonst aus image abgeleitet). */
+  galleryBase?: string;
   /** Kurze, individuelle Beschreibung (nicht auf allen Seiten identisch) */
   tagline: string;
   description: string;
@@ -113,6 +115,7 @@ export const locations: Location[] = [
       'https://www.google.com/maps?q=Atelierstra%C3%9Fe+5,+81671+M%C3%BCnchen&output=embed',
     geo: { lat: null, lng: null },
     image: '/images/standort/aussen.jpg',
+    galleryBase: '/images/standort/impression',
     tagline: 'Spanische Küche im Werksviertel.',
     description:
       'Im lebendigen Werksviertel-Mitte, unweit des Ostbahnhofs, bringt La Tasca Munich mediterrane Leichtigkeit in ein junges Stadtquartier. Tapas, Paella und Sangria – mittags wie abends, zwischen Kultur, Konzerten und Feierabend.',

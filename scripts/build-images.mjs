@@ -37,10 +37,10 @@ const MAP = [
   ['NEU - 00000048.jpg', 'galerie/gitarre'],           // Spanische Gitarre
   ['NEU - 00000040.jpg', 'about/gastgeber'],           // Gastgeber-Porträt
   ['NEU - 00000056.jpg', 'standort/aussen'],           // Außen/Terrasse „LA TASCA" (Standort-Hero + Karte)
-  ['NEU - 00000008.jpg', 'standort/aussen-01'],        // Fassade „LA TASCA"
-  ['NEU - 00000033.jpg', 'standort/aussen-02'],        // Espressomaschine „Ducale"
-  ['NEU - 00000059.jpg', 'standort/aussen-03'],        // Holzschild „L'ESTORNELL"
-  ['NEU - 00000042.jpg', 'standort/aussen-04'],        // Rioja-Weinkühlschrank
+  ['NEU - 00000008.jpg', 'standort/impression-01'],    // Fassade „LA TASCA"
+  ['NEU - 00000033.jpg', 'standort/impression-02'],    // Espressomaschine „Ducale"
+  ['NEU - 00000059.jpg', 'standort/impression-03'],    // Holzschild „L'ESTORNELL"
+  ['NEU - 00000042.jpg', 'standort/impression-04'],    // Rioja-Weinkühlschrank
   ['NEU - 00000043.jpg', 'foodtruck/spanisch'],        // TEMP: Stier-/Serviettendetail (bis echtes Foodtruck-Foto)
 ];
 

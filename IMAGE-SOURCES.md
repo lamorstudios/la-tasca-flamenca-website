@@ -28,10 +28,10 @@ La Tasca Munich (Berg am Laim). Keine Platzhalter, keine Stockbilder.
 | NEU - 00000028 (Wimpel/Korblampen) | `galerie/ambiente-bar` | Startseite · Galerie |
 | NEU - 00000048 (Gitarre) | `galerie/gitarre` | Startseite · Galerie |
 | NEU - 00000040 (Gastgeber-Porträt) | `about/gastgeber` | Über uns |
-| NEU - 00000008 (Fassade) | `standort/aussen-01` | Standort · Galerie |
-| NEU - 00000033 (Espressomaschine) | `standort/aussen-02` | Standort · Galerie |
-| NEU - 00000059 (L'Estornell-Schild) | `standort/aussen-03` | Standort · Galerie |
-| NEU - 00000042 (Rioja-Wein) | `standort/aussen-04` | Standort · Galerie |
+| NEU - 00000008 (Fassade) | `standort/impression-01` | Standort · Galerie |
+| NEU - 00000033 (Espressomaschine) | `standort/impression-02` | Standort · Galerie |
+| NEU - 00000059 (L'Estornell-Schild) | `standort/impression-03` | Standort · Galerie |
+| NEU - 00000042 (Rioja-Wein) | `standort/impression-04` | Standort · Galerie |
 | NEU - 00000043 (Stier-/Serviettendetail) | `foodtruck/spanisch` | Foodtruck — **TEMP/TODO**, später gegen echtes Foodtruck-Foto tauschen |
 | NEU - 00000018 (Barflaschen) | — | **Reserve** (nicht platziert, jederzeit einsetzbar) |
 
