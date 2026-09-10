@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 import { PageHero } from '@/components/sections/PageHero';
-import { LocationSelector } from '@/components/locations/LocationSelector';
+import { MenuCards } from '@/components/sections/MenuCards';
 
 export const metadata: Metadata = {
   title: 'Speisekarte',
   description:
-    'Tapas, Paella, Sangria und mehr: Wähle deinen Standort und entdecke die Speisekarte von La Tasca Munich.',
+    'Speisekarte und Empfehlungen von La Tasca Munich (Berg am Laim) – direkt ansehen oder als PDF herunterladen.',
   alternates: { canonical: '/speisekarte' },
 };
 
@@ -15,7 +15,7 @@ export default function SpeisekartePage() {
       <PageHero
         eyebrow="Aus der Küche"
         title="Speisekarte"
-        lead="Unsere aktuelle Speisekarte für Berg am Laim."
+        lead="Unsere aktuelle Speisekarte und die Empfehlungen aus der Tasca-Küche für Berg am Laim."
         tone="ink"
         crumbs={[
           { label: 'Start', href: '/' },
@@ -24,10 +24,7 @@ export default function SpeisekartePage() {
       />
       <section className="section bg-paper">
         <div className="container-content">
-          <p className="mb-8 max-w-prose rounded-lg bg-muted/10 p-3 text-fluid-sm text-ink/70">
-            TODO: Speisekarten-Links (PDF) je Standort in <code>src/data/locations.ts</code> hinterlegen.
-          </p>
-          <LocationSelector mode="menu" />
+          <MenuCards />
         </div>
       </section>
     </>
