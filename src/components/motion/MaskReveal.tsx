@@ -30,7 +30,7 @@ export function MaskReveal({
       className={`anim-reveal ${className ?? ''}`}
       initial={{ clipPath: 'inset(100% 0% 0% 0%)' }}
       whileInView={{ clipPath: 'inset(0% 0% 0% 0%)' }}
-      viewport={{ once, margin: '-10%' }}
+      viewport={{ once, amount: 0.2 }}
       transition={{ duration: 1.1, delay, ease: [0.65, 0.05, 0, 1] }}
     >
       {children}

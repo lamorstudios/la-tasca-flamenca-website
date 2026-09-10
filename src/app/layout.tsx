@@ -58,10 +58,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="de" className={`no-js ${fontDisplay.variable} ${fontSans.variable}`}>
       <head>
         {/* Entfernt die no-js-Klasse, sobald JS läuft. Ohne JS bleiben alle
-            Scroll-Reveals sichtbar (kritische Inhalte lesbar ohne JavaScript). */}
+            Scroll-Reveals sichtbar (kritische Inhalte lesbar ohne JavaScript).
+            Failsafe: sollte ein Scroll-Reveal (IntersectionObserver) nicht
+            auslösen, werden alle Reveals nach kurzer Zeit garantiert sichtbar
+            gemacht – Inhalte/Bilder bleiben nie dauerhaft unsichtbar. */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `document.documentElement.classList.remove('no-js');`,
+            __html: `document.documentElement.classList.remove('no-js');(function(){function r(){setTimeout(function(){document.documentElement.classList.add('reveals-ready');},2500);}if(document.readyState==='complete'){r();}else{window.addEventListener('load',r);}})();`,
           }}
         />
       </head>

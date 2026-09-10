@@ -45,7 +45,7 @@ export function Reveal({
       className={`anim-reveal${className ? ` ${className}` : ''}`}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once, margin: '-80px' }}
+      viewport={{ once, amount: 0.2 }}
       variants={variants}
     >
       {children}
@@ -69,7 +69,7 @@ export function RevealGroup({
       className={`anim-reveal${className ? ` ${className}` : ''}`}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, margin: '-60px' }}
+      viewport={{ once: true, amount: 0.2 }}
       variants={{
         hidden: {},
         visible: { transition: { staggerChildren: reduce ? 0 : stagger } },

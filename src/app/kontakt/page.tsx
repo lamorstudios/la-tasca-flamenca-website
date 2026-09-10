@@ -36,9 +36,9 @@ export default function KontaktPage() {
               <span className="flex h-11 w-11 flex-none items-center justify-center rounded-full bg-ink/10 text-ink">
                 <Mail className="h-5 w-5" aria-hidden />
               </span>
-              <span>
+              <span className="min-w-0">
                 <span className="block text-fluid-sm text-ink/55">Allgemeine Anfragen</span>
-                <span className="block font-medium text-ink">{siteConfig.contactEmail}</span>
+                <span className="block break-all font-medium text-ink">{siteConfig.contactEmail}</span>
               </span>
             </a>
             <a
@@ -48,9 +48,9 @@ export default function KontaktPage() {
               <span className="flex h-11 w-11 flex-none items-center justify-center rounded-full bg-ink/10 text-ink">
                 <Phone className="h-5 w-5" aria-hidden />
               </span>
-              <span>
+              <span className="min-w-0">
                 <span className="block text-fluid-sm text-ink/55">{locations[0].shortName}</span>
-                <span className="block font-medium text-ink">{locations[0].phone}</span>
+                <span className="block break-words font-medium text-ink">{locations[0].phone}</span>
               </span>
             </a>
           </div>

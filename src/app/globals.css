@@ -130,6 +130,14 @@
   clip-path: none !important;
 }
 
+/* Failsafe: falls ein IntersectionObserver-Reveal nicht auslöst, werden Bilder/
+   Inhalte nach kurzer Zeit garantiert sichtbar (nie dauerhaft opacity:0/geclippt).
+   Transform bleibt erhalten, damit sichtbare Reveals normal einlaufen können. */
+:root.reveals-ready .anim-reveal {
+  opacity: 1 !important;
+  clip-path: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

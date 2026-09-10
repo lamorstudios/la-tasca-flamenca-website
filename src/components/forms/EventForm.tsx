@@ -111,7 +111,7 @@ export function EventForm() {
           name="message"
           rows={4}
           placeholder={t('form.message.placeholder')}
-          className="rounded-xl border border-stone/60 bg-paper-light px-4 py-3 text-fluid-base text-ink placeholder:text-ink/40 focus:border-ink focus:outline-none focus-visible:outline-none"
+          className="w-full min-w-0 rounded-xl border border-stone/60 bg-paper-light px-4 py-3 text-fluid-base text-ink placeholder:text-ink/40 focus:border-ink focus:outline-none focus-visible:outline-none"
         />
       </div>
 
@@ -187,7 +187,7 @@ function Field({
         aria-invalid={Boolean(error)}
         aria-describedby={error ? `${name}-error` : undefined}
         className={cn(
-          'rounded-xl border bg-paper-light px-4 py-3 text-fluid-base text-ink placeholder:text-ink/40 focus:outline-none focus-visible:outline-none',
+          'w-full min-w-0 rounded-xl border bg-paper-light px-4 py-3 text-fluid-base text-ink placeholder:text-ink/40 focus:outline-none focus-visible:outline-none',
           error ? 'border-muted' : 'border-stone/60 focus:border-ink'
         )}
       />
@@ -240,7 +240,7 @@ function SelectField({
         aria-describedby={error ? `${name}-error` : undefined}
         defaultValue=""
         className={cn(
-          'rounded-xl border bg-paper-light px-4 py-3 text-fluid-base text-ink focus:outline-none focus-visible:outline-none',
+          'w-full min-w-0 rounded-xl border bg-paper-light px-4 py-3 text-fluid-base text-ink focus:outline-none focus-visible:outline-none',
           error ? 'border-muted' : 'border-stone/60 focus:border-ink'
         )}
       >
