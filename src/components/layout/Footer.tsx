@@ -157,6 +157,19 @@ export function Footer() {
           </p>
           <p>{t('footer.madeWith')}</p>
         </div>
+
+        {/* Dezenter Creator-Credit – dezent, hochwertig, kein Werbebanner */}
+        <p className="mt-6 text-center text-[0.7rem] tracking-wide text-paper/35">
+          Website made by{' '}
+          <a
+            href="https://www.lamoragency.de/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-paper/60 underline-offset-4 transition-colors hover:text-paper hover:underline"
+          >
+            LAMOR AGENCY
+          </a>
+        </p>
       </div>
     </footer>
   );
