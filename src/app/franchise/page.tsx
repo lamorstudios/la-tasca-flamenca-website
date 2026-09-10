@@ -55,7 +55,7 @@ export default function FranchisePage() {
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           </div>
-          <Figure src="/images/interiors/restaurant-modern.jpg" alt="La Tasca Munich Restaurant" tone="ink" ratio="aspect-[4/5]" label="Dein Standort" />
+          <Figure src="/images/hero/hero-lokal.jpg" alt="Innenraum des La Tasca Munich" tone="ink" ratio="aspect-[4/5]" objectPosition="50% 45%" label="Dein Standort" />
         </div>
       </section>
     </>

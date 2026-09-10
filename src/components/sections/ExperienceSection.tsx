@@ -14,8 +14,8 @@ export function ExperienceSection() {
     <section className="relative isolate flex min-h-[80svh] items-end overflow-hidden bg-ink-dark text-paper-light">
       <div aria-hidden className="absolute inset-0">
         <Figure
-          src="/images/interiors/atmosphere-evening.jpg"
-          alt="Abendstimmung im La Tasca Munich"
+          src="/images/ambiente/terrasse.jpg"
+          alt="Terrasse des La Tasca Munich"
           tone="ink"
           ratio=""
           rounded={false}

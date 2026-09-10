@@ -112,7 +112,7 @@ export const locations: Location[] = [
     mapsEmbedUrl:
       'https://www.google.com/maps?q=Atelierstra%C3%9Fe+5,+81671+M%C3%BCnchen&output=embed',
     geo: { lat: null, lng: null },
-    image: '/images/locations/location-berg-am-laim.jpg',
+    image: '/images/standort/aussen.jpg',
     tagline: 'Spanische Küche im Werksviertel.',
     description:
       'Im lebendigen Werksviertel-Mitte, unweit des Ostbahnhofs, bringt La Tasca Munich mediterrane Leichtigkeit in ein junges Stadtquartier. Tapas, Paella und Sangria – mittags wie abends, zwischen Kultur, Konzerten und Feierabend.',

@@ -4,9 +4,8 @@ import { cn } from '@/lib/cn';
  * Bild-Komponente.
  * Rendert das Bild als <picture> mit AVIF- und WebP-Quelle (aus /public).
  * Die Dateien liegen unter dem angegebenen Pfad (Endung wird auf .avif/.webp
- * abgeleitet). Aktuell sind es hochwertige Marken-Platzhalter
- * (scripts/gen-placeholders.mjs); mit `npm run images` durch echte, lizenzfreie
- * Fotos ersetzbar (gleiche Dateinamen). Siehe IMAGE-SOURCES.md.
+ * abgeleitet). Die echten Restaurantfotos werden mit `npm run images` aus
+ * ./incoming-photos erzeugt (siehe scripts/build-images.mjs, IMAGE-SOURCES.md).
  *
  * Hinter dem Bild liegt eine tonale Fläche als Fallback (kein Layout-Shift,
  * kein weißes Aufblitzen).
@@ -21,7 +20,7 @@ const toneBg: Record<Tone, string> = {
 };
 
 interface FigureProps {
-  /** Basis-Pfad, z. B. /images/food/paella-seafood.jpg (Endung wird ignoriert) */
+  /** Basis-Pfad, z. B. /images/drinks/sangria.jpg (Endung wird ignoriert) */
   src: string;
   /** Beschreibender Alt-Text (Pflicht für Barrierefreiheit) */
   alt: string;
@@ -36,6 +35,8 @@ interface FigureProps {
   rounded?: boolean;
   /** sizes-Attribut für responsives Laden */
   sizes?: string;
+  /** object-position pro Bild (z. B. "center", "50% 40%") – steuert den Ausschnitt */
+  objectPosition?: string;
 }
 
 export function Figure({
@@ -47,6 +48,7 @@ export function Figure({
   priority = false,
   rounded = true,
   sizes,
+  objectPosition,
 }: FigureProps) {
   const base = src.replace(/\.(jpe?g|png|webp|avif)$/i, '');
 
@@ -71,6 +73,7 @@ export function Figure({
           decoding="async"
           fetchPriority={priority ? 'high' : 'auto'}
           sizes={sizes}
+          style={objectPosition ? { objectPosition } : undefined}
           className="absolute inset-0 h-full w-full object-cover"
         />
       </picture>

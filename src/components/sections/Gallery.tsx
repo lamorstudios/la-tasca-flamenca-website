@@ -10,10 +10,10 @@ import { Reveal } from '@/components/motion/Reveal';
  * Startseite (bewusst zurückhaltend).
  */
 const items = [
-  { src: '/images/interiors/restaurant-interior.jpg', tone: 'ink' as const, ratio: 'aspect-[4/5]', label: 'Innenraum' },
-  { src: '/images/gallery/gallery-guests-01.jpg', tone: 'muted' as const, ratio: 'aspect-[4/5]', label: 'Gäste', pad: true },
-  { src: '/images/gallery/gallery-mallorca-01.jpg', tone: 'stone' as const, ratio: 'aspect-[4/5]', label: 'Mediterran' },
-  { src: '/images/food/tapas-detail.jpg', tone: 'ink' as const, ratio: 'aspect-[4/5]', label: 'Tapas', pad: true },
+  { src: '/images/galerie/ambiente-bar.jpg', tone: 'ink' as const, ratio: 'aspect-[4/5]', label: 'Ambiente' },
+  { src: '/images/galerie/service.jpg', tone: 'muted' as const, ratio: 'aspect-[4/5]', label: 'Service', pad: true },
+  { src: '/images/galerie/gitarre.jpg', tone: 'stone' as const, ratio: 'aspect-[4/5]', label: 'Livemusik' },
+  { src: '/images/drinks/mojito.jpg', tone: 'ink' as const, ratio: 'aspect-[4/5]', label: 'Mojito', pad: true },
 ];
 
 export function Gallery() {

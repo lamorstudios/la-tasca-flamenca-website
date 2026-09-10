@@ -4,16 +4,14 @@ import { Figure } from '@/components/ui/Figure';
 import { MaskReveal } from '@/components/motion/MaskReveal';
 
 /**
- * Großflächige Food-Bildsequenz (full-bleed). Wechselnde Formate,
+ * Großflächige Bildsequenz (full-bleed) aus der Bar. Wechselnde Formate,
  * Mask-Reveal beim Scrollen. Reine Bildfläche, kein Text — lässt die
  * Fotografie wirken.
- *
- * TODO: echte Food-Fotografie einsetzen (siehe public/images/PLATZHALTER.md).
  */
 const shots = [
-  { src: '/images/food/paella-seafood.jpg', alt: 'Paella aus der Pfanne', tone: 'ink' as const, ratio: 'aspect-[3/4]', label: 'Paella' },
-  { src: '/images/food/tapas-detail.jpg', alt: 'Tapas, Nahaufnahme', tone: 'muted' as const, ratio: 'aspect-[4/5]', label: 'Tapas', pad: 'sm:mt-16' },
-  { src: '/images/food/sangria-table.jpg', alt: 'Sangria & Wein', tone: 'stone' as const, ratio: 'aspect-[3/4]', label: 'Sangria' },
+  { src: '/images/drinks/sangria.jpg', alt: 'Hausgemachte Sangría im Glas', tone: 'ink' as const, ratio: 'aspect-[3/4]', label: 'Sangría' },
+  { src: '/images/drinks/mojito.jpg', alt: 'Frisch gemixter Mojito', tone: 'muted' as const, ratio: 'aspect-[4/5]', label: 'Mojito', pad: 'sm:mt-16' },
+  { src: '/images/drinks/espresso-martini.jpg', alt: 'Espresso Martini an der Bar', tone: 'stone' as const, ratio: 'aspect-[3/4]', label: 'Espresso Martini' },
 ];
 
 export function FoodSequence() {

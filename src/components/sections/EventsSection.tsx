@@ -8,8 +8,8 @@ import { Reveal } from '@/components/motion/Reveal';
 import { MaskReveal } from '@/components/motion/MaskReveal';
 
 const tiles = [
-  { key: 'private', src: '/images/events/private-event.jpg', tone: 'ink' as const, href: '/events-catering' },
-  { key: 'catering', src: '/images/events/catering-spread.jpg', tone: 'muted' as const, href: '/events-catering' },
+  { key: 'private', src: '/images/events/gedeckter-tisch.jpg', tone: 'ink' as const, href: '/events-catering' },
+  { key: 'catering', src: '/images/events/terrassentisch.jpg', tone: 'muted' as const, href: '/events-catering' },
 ];
 
 export function EventsSection() {

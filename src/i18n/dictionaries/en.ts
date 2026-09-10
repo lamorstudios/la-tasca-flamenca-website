@@ -61,7 +61,7 @@ const en: Partial<Dictionary> = {
   'locations.headline': 'Find us in Berg am Laim.',
   'locations.subline': 'Spanish cuisine in Munich — right in the Werksviertel.',
 
-  'dishes.eyebrow': 'Menu',
+  'dishes.eyebrow': 'Bar & Kitchen',
   'dishes.headline': 'Small plates. Long nights.',
 
   'finalCta.headline': 'Your table is waiting.',

@@ -55,7 +55,7 @@ export default function EventsPage() {
       <section className="bg-paper-light">
         <div className="grid lg:grid-cols-2">
           <div className="relative min-h-[40vh] lg:min-h-full">
-            <Figure src="/images/events/celebration.jpg" alt="Feiern im La Tasca Munich" tone="ink" ratio="" rounded={false} className="absolute inset-0 h-full" label="Feiern & Events" />
+            <Figure src="/images/events/cava.jpg" alt="Cava für besondere Anlässe im La Tasca Munich" tone="ink" ratio="" rounded={false} className="absolute inset-0 h-full" label="Feiern & Events" />
           </div>
           <div className="px-5 py-section sm:px-8 lg:px-12">
             <div className="mx-auto max-w-xl">

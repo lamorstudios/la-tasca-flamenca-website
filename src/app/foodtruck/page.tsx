@@ -26,7 +26,8 @@ export default function FoodtruckPage() {
       />
       <section className="section bg-paper">
         <div className="container-content grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <Figure src="/images/events/foodtruck.jpg" alt="La Tasca Munich Foodtruck" tone="ink" ratio="aspect-[4/3]" label="Foodtruck" />
+          {/* TODO: temporäres Motiv (spanisches Detail) – gegen echtes Foodtruck-Foto tauschen, sobald vorhanden. */}
+          <Figure src="/images/foodtruck/spanisch.jpg" alt="Spanisches Flair – La Tasca Munich" tone="ink" ratio="aspect-[4/3]" label="Foodtruck" />
           <div className="max-w-prose">
             <p className="text-fluid-lg leading-relaxed text-ink/80">
               Ob Firmenfeier, Markt, Hochzeit oder Straßenfest: Unser Foodtruck bringt das Spaniengefühl

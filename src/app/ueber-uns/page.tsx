@@ -33,7 +33,7 @@ export default function AboutPage() {
       <section className="section bg-paper">
         <div className="container-content grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div className="relative">
-            <Figure src="/images/food/sharing-table.jpg" alt="Spanische Küche zum Teilen" tone="ink" ratio="aspect-[4/5]" label="Unsere Geschichte" />
+            <Figure src="/images/about/gastgeber.jpg" alt="Gastgeber im La Tasca Munich" tone="ink" ratio="aspect-[4/5]" objectPosition="62% center" label="Unsere Geschichte" />
           </div>
           <div className="max-w-prose">
             <p className="text-fluid-lg leading-relaxed text-ink/80">

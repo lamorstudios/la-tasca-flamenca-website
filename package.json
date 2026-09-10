@@ -8,8 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "placeholders": "node scripts/gen-placeholders.mjs",
-    "images": "node scripts/fetch-images.mjs"
+    "images": "node scripts/build-images.mjs"
   },
   "dependencies": {
     "framer-motion": "^11.11.17",

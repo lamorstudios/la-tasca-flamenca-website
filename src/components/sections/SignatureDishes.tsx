@@ -8,12 +8,12 @@ import { Reveal } from '@/components/motion/Reveal';
 import { MaskReveal } from '@/components/motion/MaskReveal';
 
 /**
- * Menü-Teaser — editorial, asymmetrisch. Keine Preise (bewusst nicht erfunden).
+ * Bar-&-Küche-Teaser — editorial, asymmetrisch. Keine Preise (bewusst nicht erfunden).
  */
 const dishes = [
-  { key: 'tapas', src: '/images/food/tapas-closeup.jpg', tone: 'muted' as const, ratio: 'aspect-[4/5]' },
-  { key: 'paella', src: '/images/food/paella-seafood.jpg', tone: 'ink' as const, ratio: 'aspect-[4/5]' },
-  { key: 'sangria', src: '/images/food/sangria-table.jpg', tone: 'stone' as const, ratio: 'aspect-[4/5]' },
+  { key: 'tageskarte', src: '/images/details/tageskarte.jpg', tone: 'muted' as const, ratio: 'aspect-[4/5]' },
+  { key: 'sangria', src: '/images/drinks/sangria.jpg', tone: 'ink' as const, ratio: 'aspect-[4/5]' },
+  { key: 'bar', src: '/images/drinks/espresso-martini.jpg', tone: 'stone' as const, ratio: 'aspect-[4/5]' },
 ];
 
 export function SignatureDishes() {

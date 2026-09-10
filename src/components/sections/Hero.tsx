@@ -24,13 +24,14 @@ export function Hero() {
       <div aria-hidden className="absolute inset-0">
         {/* VIDEO (optional): /public/videos/hero.mp4 + Poster hier einkommentieren. */}
         <Figure
-          src="/images/hero/hero-restaurant-night.jpg"
+          src="/images/hero/hero-lokal.jpg"
           alt=""
           tone="ink"
           ratio=""
           rounded={false}
           priority
           sizes="100vw"
+          objectPosition="50% 42%"
           className="h-full"
         />
         {/* Overlay für Textkontrast */}

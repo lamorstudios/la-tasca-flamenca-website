@@ -2,6 +2,9 @@ import type { MetadataRoute } from 'next';
 import { siteConfig } from '@/data/site';
 import { getLocationSlugs } from '@/data/locations';
 
+// Statisch generieren (u. a. für statischen Export / Netlify Drop).
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteConfig.url;
 

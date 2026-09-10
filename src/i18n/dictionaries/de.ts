@@ -71,25 +71,22 @@ const de = {
     'Spanische Küche in München – mitten im Werksviertel, Berg am Laim.',
   'locations.detailsFor': 'Details zu {name}',
 
-  // Signature Dishes
-  'dishes.eyebrow': 'Karte',
+  // Bar & Küche (Teaser)
+  'dishes.eyebrow': 'Bar & Küche',
   'dishes.headline': 'Kleine Teller. Lange Abende.',
   'dishes.subline':
-    'Von der ersten Tapa bis zur letzten Sangria – hier ein Vorgeschmack auf das, was auf den Tisch kommt.',
-  'dishes.tapas.title': 'Tapas',
-  'dishes.tapas.text':
-    'Über dreißig kleine Gerichte zum Teilen – von Gambas al ajillo bis Patatas bravas, mit viel Meeresfrüchten und Vegetarischem.',
-  'dishes.paella.title': 'Paella',
-  'dishes.paella.text':
-    'Frisch in der Pfanne zubereitet, mit Safran, Meeresfrüchten oder Gemüse. Die Auswahl ist groß.',
-  'dishes.sangria.title': 'Sangria & Vino',
+    'Spanischer Genuss zum Teilen – Klassiker aus der Küche, Drinks aus der Bar und Zeit für einen langen Abend.',
+  'dishes.tageskarte.title': 'Tageskarte',
+  'dishes.tageskarte.text':
+    'Was frisch ist, steht auf der Tafel – spanische Klassiker zum Teilen, täglich wechselnd.',
+  'dishes.sangria.title': 'Sangría',
   'dishes.sangria.text':
-    'Spanische Weine, hausgemachte Sangria und ein Cava für die guten Momente. Salud.',
-  'dishes.dessert.title': 'Dulces',
-  'dishes.dessert.text':
-    'Crema catalana, Tarta und wechselnde Süßspeisen – der beste Grund, noch ein bisschen zu bleiben.',
+    'Hausgemacht, fruchtig und kühl – der Klassiker für lange Abende. Salud.',
+  'dishes.bar.title': 'Aus der Bar',
+  'dishes.bar.text':
+    'Vom Espresso Martini bis zum spanischen Wein: Drinks, die den Abend tragen.',
   'dishes.note':
-    'Preise und Verfügbarkeit können sich ändern. Die aktuelle Karte findest du auf der Speisekarten-Seite.',
+    'Die vollständige Auswahl an Tapas, Gerichten und Getränken findest du auf der Speisekarten-Seite. Verfügbarkeit kann sich ändern.',
 
   // Erlebnisbereich
   'experience.eyebrow': 'Erlebnis',
