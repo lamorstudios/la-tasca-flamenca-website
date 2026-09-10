@@ -135,6 +135,7 @@ const de = {
   'form.consent':
     'Ich habe die Datenschutzerklärung gelesen und bin mit der Verarbeitung meiner Daten zur Bearbeitung der Anfrage einverstanden.',
   'form.submit': 'Anfrage senden / Send request',
+  'form.time': 'Uhrzeit / Time',
   'form.optional': 'optional',
   'form.required': 'Pflichtfeld',
   'form.error.name': 'Bitte gib deinen Namen an.',
@@ -146,6 +147,24 @@ const de = {
     'Wir haben deine Nachricht erhalten und melden uns in Kürze bei dir.',
   'form.backendNote':
     'Hinweis: Formularversand ist technisch vorbereitet, aber noch nicht an einen Versanddienst angebunden.',
+
+  // Reservierung
+  'reserve.callEyebrow': 'Telefonisch',
+  'reserve.callTitle': 'Direkt anrufen',
+  'reserve.callText':
+    'Am schnellsten geht die Reservierung telefonisch – wir sind gerne für dich da.',
+  'reserve.formEyebrow': 'Anfrage',
+  'reserve.formTitle': 'Reservierungsanfrage senden',
+  'reserve.formText':
+    'Sende uns deine Wunschdaten. Deine Reservierung ist erst nach unserer Bestätigung verbindlich.',
+  'reserve.submit': 'Reservierungsanfrage senden',
+  'reserve.success':
+    'Vielen Dank! Deine Reservierungsanfrage wurde gesendet. Die Reservierung ist erst nach Bestätigung durch unser Team verbindlich.',
+  'reserve.error':
+    'Die Anfrage konnte leider nicht gesendet werden. Bitte ruf uns unter {phone} an.',
+  'reserve.error.date': 'Bitte wähle ein Datum.',
+  'reserve.error.time': 'Bitte wähle eine Uhrzeit.',
+  'reserve.error.guests': 'Bitte gib die Anzahl der Gäste an.',
 
   // Galerie
   'gallery.eyebrow': 'Eindrücke',
