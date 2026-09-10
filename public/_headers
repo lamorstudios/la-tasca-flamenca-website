@@ -1,0 +1,7 @@
+# Cache-Header (Netlify). Bilder und gehashte Build-Assets lange cachen.
+
+/images/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

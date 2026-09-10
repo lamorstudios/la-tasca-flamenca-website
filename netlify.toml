@@ -1,0 +1,13 @@
+# Netlify-Konfiguration — La Tasca Munich (Next.js 15, App Router)
+# Das offizielle Next.js-Plugin übernimmt Build-Output, Redirects (aus
+# next.config.mjs) und Header automatisch. publish bleibt ".next".
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

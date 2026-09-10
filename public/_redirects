@@ -1,0 +1,15 @@
+# Fallback-Redirects (greifen auch bei statischem Export).
+# Bei serverseitigem Betrieb übernimmt next.config.mjs; diese Datei ist die
+# sichere Reserve. Nur noch ein Standort: Berg am Laim.
+
+/berg-am-laim              /standorte/berg-am-laim   301
+/neuhausen                 /standorte/berg-am-laim   301
+/standorte/neuhausen       /standorte/berg-am-laim   301
+/wolfratshausen            /standorte/berg-am-laim   301
+/location/wolfratshausen   /standorte/berg-am-laim   301
+/standorte/wolfratshausen  /standorte/berg-am-laim   301
+/mallorca                  /standorte/berg-am-laim   301
+/peguera                   /standorte/berg-am-laim   301
+/standorte/peguera         /standorte/berg-am-laim   301
+/standorte/mallorca        /standorte/berg-am-laim   301
+/about                     /ueber-uns                301
