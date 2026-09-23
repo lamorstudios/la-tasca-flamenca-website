@@ -30,7 +30,7 @@ export function PageHero({
         {eyebrow && (
           <p className={dark ? 'eyebrow text-muted-light' : 'eyebrow'}>{eyebrow}</p>
         )}
-        <h1 className="mt-4 max-w-5xl text-fluid-3xl font-semibold leading-[0.98] tracking-tightest">
+        <h1 className="mt-4 max-w-5xl hyphens-auto break-words text-fluid-3xl font-semibold leading-[0.98] tracking-tightest">
           {title}
         </h1>
         {lead && (

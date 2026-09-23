@@ -48,7 +48,7 @@ export default function ImpressumPage() {
               <p className="mt-2">
                 Telefon: {locations[0].phone}
                 <br />
-                E-Mail: {siteConfig.contactEmail} <span className="text-ink/45">(TODO bestätigen)</span>
+                E-Mail: {siteConfig.contactEmail}
               </p>
             </div>
 

@@ -15,12 +15,13 @@ export const siteConfig = {
   url: 'https://www.latascaflamenca.com',
   locale: 'de_DE',
   // Zentrale Kontaktdaten (Hauptstandort). Standortbezogene Daten in locations.ts.
-  contactEmail: 'info@latascaflamenca.com', // TODO: offizielle E-Mail bestätigen
+  contactEmail: 'info@latascamunich.de',
   // WhatsApp-Nummer NUR Ziffern inkl. Ländervorwahl, z. B. '491701234567'.
-  // Leer = WhatsApp-Button wird ausgeblendet (bis Betreiber die Nummer liefert).
+  // Leer = WhatsApp-Button wird ausgeblendet (aktuell bewusst deaktiviert).
   whatsapp: '',
-  // Link zum DISH-/Google-Eintrag (Reservierung/Profil). Leer = Button ausgeblendet.
-  dishUrl: '',
+  // Google-/DISH-Online-Reservierung (bereinigter Reserve-Link, ohne Tracking).
+  // Leer = Button ausgeblendet.
+  dishUrl: 'https://www.google.com/maps/reserve/v/dine/c/YqmjmO3wxL0',
   social: {
     instagram: 'https://www.instagram.com/latascaflamenca_mallorca/', // TODO: Haupt-Instagram bestätigen
     facebook: 'https://www.facebook.com/Latascaflamenca.bardetapas/',
