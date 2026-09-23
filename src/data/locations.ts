@@ -60,8 +60,6 @@ export interface Location {
   description: string;
   /** Besonderheiten des Standorts */
   highlights: string[];
-  /** Ist dies ein Franchise-Standort? */
-  franchise?: boolean;
   social?: {
     instagram?: string;
     facebook?: string;
@@ -103,8 +101,8 @@ export const locations: Location[] = [
     // TODO: Postleitzahl bestätigen (Werksviertel-Mitte, i. d. R. 81671 München)
     postalCode: '81671',
     address: 'Atelierstraße 5, 81671 München',
-    phone: '+49 179 7830376',
-    phoneHref: '+491797830376',
+    phone: '089 49059959',
+    phoneHref: '+498949059959',
     openingHours: [...hours(['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], '11:30', '00:00')],
     openingNote: 'TODO: Öffnungszeiten (evtl. abweichende Küchenzeiten) durch Betreiber bestätigen.',
     reservationUrl: undefined,

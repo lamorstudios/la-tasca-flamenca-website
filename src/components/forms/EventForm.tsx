@@ -4,7 +4,6 @@ import { useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { CheckCircle2, Loader2 } from 'lucide-react';
 import { useT } from '@/i18n/LanguageProvider';
-import { locations } from '@/data/locations';
 import { cn } from '@/lib/cn';
 
 interface Errors {
@@ -87,19 +86,11 @@ export function EventForm() {
             ['wedding', t('form.eventType.wedding')],
             ['corporate', t('form.eventType.corporate')],
             ['catering', t('form.eventType.catering')],
-            ['foodtruck', t('form.eventType.foodtruck')],
             ['other', t('form.eventType.other')],
           ]}
         />
         <Field label={t('form.date')} name="date" type="date" optional optionalLabel={t('form.optional')} />
         <Field label={t('form.guests')} name="guests" type="number" min={1} optional optionalLabel={t('form.optional')} />
-        <SelectField label={t('form.location')} name="location"
-          placeholder={t('form.location.placeholder')} optional optionalLabel={t('form.optional')}
-          options={[
-            ['any', t('form.location.any')],
-            ...locations.map((l) => [l.slug, l.shortName] as [string, string]),
-          ]}
-        />
       </div>
 
       <div className="flex flex-col gap-1.5">

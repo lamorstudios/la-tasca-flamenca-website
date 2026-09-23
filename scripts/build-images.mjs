@@ -41,7 +41,6 @@ const MAP = [
   ['NEU - 00000033.jpg', 'standort/impression-02'],    // Espressomaschine „Ducale"
   ['NEU - 00000059.jpg', 'standort/impression-03'],    // Holzschild „L'ESTORNELL"
   ['NEU - 00000042.jpg', 'standort/impression-04'],    // Rioja-Weinkühlschrank
-  ['NEU - 00000043.jpg', 'foodtruck/spanisch'],        // TEMP: Stier-/Serviettendetail (bis echtes Foodtruck-Foto)
 ];
 
 // OG-Vorschaubild (Social) aus dem Außenmotiv, fix 1200×630 (Schriftzug oben halten).

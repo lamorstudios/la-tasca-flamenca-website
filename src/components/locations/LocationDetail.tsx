@@ -111,11 +111,6 @@ export function LocationDetail({ location }: { location: Location }) {
                   </li>
                 ))}
               </ul>
-              {location.franchise && (
-                <p className="mt-4 inline-flex rounded-full bg-muted/15 px-3 py-1 text-fluid-sm text-ink/70">
-                  {t('common.franchisePartner')}
-                </p>
-              )}
             </Reveal>
           </div>
 

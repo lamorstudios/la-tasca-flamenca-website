@@ -12,9 +12,7 @@ const de = {
   'nav.locations': 'Standorte',
   'nav.menu': 'Speisekarte',
   'nav.events': 'Events & Catering',
-  'nav.franchise': 'Franchise',
   'nav.contact': 'Kontakt',
-  'nav.foodtruck': 'Foodtruck',
   'nav.careers': 'Karriere',
   'nav.imprint': 'Impressum',
   'nav.privacy': 'Datenschutz',
@@ -360,7 +358,6 @@ const de = {
   'breadcrumb.home': 'Start',
 
   // Diverse
-  'common.franchisePartner': 'Franchise-Partner',
   'common.phone': 'Telefon',
   'common.address': 'Adresse',
 };

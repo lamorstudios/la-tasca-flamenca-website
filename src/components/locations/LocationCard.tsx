@@ -30,11 +30,6 @@ export function LocationCard({ location, index = 0 }: { location: Location; inde
           label={location.shortName}
           className="transition-transform duration-[900ms] ease-editorial group-hover:scale-[1.04]"
         />
-        {location.franchise && (
-          <span className="absolute left-3 top-3 bg-paper-light/90 px-2.5 py-1 text-[0.65rem] uppercase tracking-label text-ink">
-            {t('common.franchisePartner')}
-          </span>
-        )}
       </Link>
 
       <div className="mt-4 flex items-start justify-between gap-3">

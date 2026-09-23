@@ -10,8 +10,8 @@ import { ReservationCTA } from '@/components/sections/ReservationCTA';
 
 /**
  * Startseite — bewusst reduziert. Weniger, dafür stärkere Sektionen.
- * (Newsletter, Bewertungen, Instagram und Franchise bewusst NICHT auf der
- * Startseite — sie leben auf ihren eigenen Seiten.)
+ * (Newsletter, Bewertungen und Instagram bewusst NICHT auf der Startseite —
+ * sie leben auf ihren eigenen Seiten.)
  */
 export default function HomePage() {
   return (

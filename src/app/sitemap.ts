@@ -14,8 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/standorte',
     '/speisekarte',
     '/events-catering',
-    '/foodtruck',
-    '/franchise',
     '/kontakt',
     '/karriere',
     '/reservierung',

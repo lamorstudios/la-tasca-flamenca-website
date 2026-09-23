@@ -22,6 +22,9 @@ const nextConfig = {
       { source: '/standorte/peguera', destination: toBergAmLaim, permanent: true },
       { source: '/standorte/mallorca', destination: toBergAmLaim, permanent: true },
       { source: '/about', destination: '/ueber-uns', permanent: true },
+      // Entfernte Bereiche Foodtruck & Franchise → keine toten Links
+      { source: '/foodtruck', destination: '/events-catering', permanent: true },
+      { source: '/franchise', destination: '/', permanent: true },
     ];
   },
 };

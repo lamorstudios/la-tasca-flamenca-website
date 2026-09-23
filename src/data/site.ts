@@ -16,6 +16,11 @@ export const siteConfig = {
   locale: 'de_DE',
   // Zentrale Kontaktdaten (Hauptstandort). Standortbezogene Daten in locations.ts.
   contactEmail: 'info@latascaflamenca.com', // TODO: offizielle E-Mail bestätigen
+  // WhatsApp-Nummer NUR Ziffern inkl. Ländervorwahl, z. B. '491701234567'.
+  // Leer = WhatsApp-Button wird ausgeblendet (bis Betreiber die Nummer liefert).
+  whatsapp: '',
+  // Link zum DISH-/Google-Eintrag (Reservierung/Profil). Leer = Button ausgeblendet.
+  dishUrl: '',
   social: {
     instagram: 'https://www.instagram.com/latascaflamenca_mallorca/', // TODO: Haupt-Instagram bestätigen
     facebook: 'https://www.facebook.com/Latascaflamenca.bardetapas/',
@@ -49,7 +54,6 @@ export const primaryNav: NavItem[] = [
   { labelKey: 'nav.locations', href: '/standorte', isLocations: true },
   { labelKey: 'nav.menu', href: '/speisekarte' },
   { labelKey: 'nav.events', href: '/events-catering' },
-  { labelKey: 'nav.franchise', href: '/franchise' },
   { labelKey: 'nav.contact', href: '/kontakt' },
 ];
 
@@ -58,8 +62,6 @@ export const footerNav = {
     { labelKey: 'nav.about', href: '/ueber-uns' },
     { labelKey: 'nav.menu', href: '/speisekarte' },
     { labelKey: 'nav.events', href: '/events-catering' },
-    { labelKey: 'nav.foodtruck', href: '/foodtruck' },
-    { labelKey: 'nav.franchise', href: '/franchise' },
     { labelKey: 'nav.careers', href: '/karriere' },
   ],
   legal: [

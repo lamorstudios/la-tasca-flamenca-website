@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { PartyPopper, ChefHat, Truck, Building2, Cake, Heart } from 'lucide-react';
+import { PartyPopper, ChefHat, Building2, Cake, Heart } from 'lucide-react';
 import { PageHero } from '@/components/sections/PageHero';
 import { Figure } from '@/components/ui/Figure';
 import { EventForm } from '@/components/forms/EventForm';
@@ -7,7 +7,7 @@ import { EventForm } from '@/components/forms/EventForm';
 export const metadata: Metadata = {
   title: 'Events & Catering',
   description:
-    'Private Feiern, Hochzeiten, Firmenevents, Catering und Foodtruck: La Tasca Munich bringt spanische Lebensfreude zu deinem Anlass. Jetzt anfragen.',
+    'Private Feiern, Hochzeiten, Firmenevents und Catering: La Tasca Munich in Berg am Laim bringt spanische Lebensfreude zu deinem Anlass. Jetzt anfragen.',
   alternates: { canonical: '/events-catering' },
 };
 
@@ -17,7 +17,6 @@ const offers = [
   { icon: Building2, title: 'Firmenevents', text: 'Vom Team-Dinner bis zur Weihnachtsfeier.' },
   { icon: PartyPopper, title: 'Private Feiern', text: 'Exklusiv buchbare Bereiche für deinen Anlass.' },
   { icon: ChefHat, title: 'Catering', text: 'Tapas & Paella – frisch zu dir gebracht.' },
-  { icon: Truck, title: 'Foodtruck', text: 'Spanien mobil – für Märkte, Feste und Firmen.' },
 ];
 
 export default function EventsPage() {
