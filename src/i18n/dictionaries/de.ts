@@ -92,20 +92,17 @@ const de = {
   'experience.text':
     'Volle Tische, geteilte Teller, Gespräche ohne Ende. Kein Ort zum schnellen Essen – ein Ort zum Bleiben.',
 
-  // Events / Catering / Foodtruck
+  // Events / Catering
   'events.eyebrow': 'Events',
   'events.headline': 'Für private Abende.',
   'events.subline':
-    'Feiern, Firmenevents, Catering und Foodtruck. Ein spanischer Abend für deinen Anlass.',
+    'Feiern, Firmenevents und Catering. Ein spanischer Abend für deinen Anlass.',
   'events.private.title': 'Private Feiern & Events',
   'events.private.text':
     'Geburtstage, Hochzeiten, Firmenfeiern. Exklusiv buchbare Bereiche und Menüs zum Teilen.',
-  'events.catering.title': 'Catering & Foodtruck',
+  'events.catering.title': 'Catering',
   'events.catering.text':
     'Spanische Küche bei dir – von der Tapas-Auswahl bis zur Paella für die große Runde.',
-  'events.foodtruck.title': 'Foodtruck',
-  'events.foodtruck.text':
-    'Unser Foodtruck bringt Paella und Tapas direkt zu deinem Event, Markt oder Firmengelände.',
 
   // Event-Formular
   'form.eyebrow': 'Anfrage',
@@ -121,7 +118,6 @@ const de = {
   'form.eventType.wedding': 'Hochzeit / Wedding',
   'form.eventType.corporate': 'Firmenveranstaltung / Corporate event',
   'form.eventType.catering': 'Catering / Catering',
-  'form.eventType.foodtruck': 'Foodtruck / Food truck',
   'form.eventType.other': 'Sonstiges / Other',
   'form.date': 'Wunschdatum / Preferred date',
   'form.guests': 'Anzahl der Gäste / Number of guests',
@@ -298,12 +294,6 @@ const de = {
   'page.events.title': 'Events & Catering',
   'page.events.lead':
     'Von der intimen Feier bis zum großen Fest – wir bringen spanische Lebensfreude zu deinem Anlass.',
-
-  'page.foodtruck.title': 'Foodtruck',
-  'page.foodtruck.lead':
-    'Paella und Tapas, frisch zubereitet – dort, wo dein Event stattfindet.',
-  'page.foodtruck.text':
-    'Ob Firmenfeier, Markt, Hochzeit oder Straßenfest: Unser Foodtruck bringt das Spaniengefühl direkt zu dir. Erzähl uns von deinem Anlass, und wir machen dir ein Angebot.',
 
   'page.franchise.title': 'Franchise',
   'page.franchise.lead':
