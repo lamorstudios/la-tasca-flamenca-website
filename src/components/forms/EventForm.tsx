@@ -9,6 +9,7 @@ import { cn } from '@/lib/cn';
 interface Errors {
   name?: string;
   email?: string;
+  phone?: string;
   eventType?: string;
   consent?: string;
 }
@@ -33,6 +34,7 @@ export function EventForm() {
     if (!String(data.get('name') ?? '').trim()) e.name = t('form.error.name');
     const email = String(data.get('email') ?? '').trim();
     if (!EMAIL_RE.test(email)) e.email = t('form.error.email');
+    if (!String(data.get('phone') ?? '').trim()) e.phone = t('form.error.phone');
     if (!String(data.get('eventType') ?? '')) e.eventType = t('form.error.eventType');
     if (!data.get('consent')) e.consent = t('form.error.consent');
     return e;
@@ -78,7 +80,7 @@ export function EventForm() {
       <div className="grid gap-5 sm:grid-cols-2">
         <Field label={t('form.name')} name="name" required error={errors.name} />
         <Field label={t('form.email')} name="email" type="email" required error={errors.email} />
-        <Field label={t('form.phone')} name="phone" type="tel" optional optionalLabel={t('form.optional')} />
+        <Field label={t('form.phone')} name="phone" type="tel" required error={errors.phone} autoComplete="tel" />
         <SelectField label={t('form.eventType')} name="eventType" required error={errors.eventType}
           placeholder={t('form.eventType.placeholder')}
           options={[
@@ -146,6 +148,7 @@ function Field({
   optionalLabel,
   error,
   min,
+  autoComplete,
 }: {
   label: string;
   name: string;
@@ -155,6 +158,7 @@ function Field({
   optionalLabel?: string;
   error?: string;
   min?: number;
+  autoComplete?: string;
 }) {
   return (
     <div className="flex flex-col gap-1.5">
@@ -174,6 +178,7 @@ function Field({
         type={type}
         min={min}
         required={required}
+        autoComplete={autoComplete}
         aria-required={required}
         aria-invalid={Boolean(error)}
         aria-describedby={error ? `${name}-error` : undefined}

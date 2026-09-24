@@ -134,6 +134,7 @@ const de = {
   'form.required': 'Pflichtfeld',
   'form.error.name': 'Bitte gib deinen Namen an.',
   'form.error.email': 'Bitte gib eine gültige E-Mail-Adresse an.',
+  'form.error.phone': 'Bitte gib deine Telefonnummer an.',
   'form.error.consent': 'Bitte stimme der Datenverarbeitung zu.',
   'form.error.eventType': 'Bitte wähle eine Art der Veranstaltung.',
   'form.success.title': 'Danke für deine Anfrage!',

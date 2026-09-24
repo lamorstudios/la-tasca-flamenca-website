@@ -42,6 +42,7 @@ export function ReservationForm() {
     const next: Record<string, string> = {};
     if (!name) next.name = t('form.error.name');
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) next.email = t('form.error.email');
+    if (!phone) next.phone = t('form.error.phone');
     if (!guests) next.guests = t('reserve.error.guests');
     if (!date) next.date = t('reserve.error.date');
     if (!time) next.time = t('reserve.error.time');
@@ -91,7 +92,7 @@ export function ReservationForm() {
       <div className="grid gap-5 sm:grid-cols-2">
         <Field label={t('form.name')} name="name" required error={errors.name} autoComplete="name" />
         <Field label={t('form.email')} name="email" type="email" required error={errors.email} autoComplete="email" />
-        <Field label={t('form.phone')} name="phone" type="tel" optional optionalLabel={t('form.optional')} autoComplete="tel" />
+        <Field label={t('form.phone')} name="phone" type="tel" required error={errors.phone} autoComplete="tel" />
         <Field label={t('form.guests')} name="guests" type="number" min={1} required error={errors.guests} />
         <Field label={t('form.date')} name="date" type="date" required error={errors.date} />
         <Field label={t('form.time')} name="time" type="time" required error={errors.time} />
