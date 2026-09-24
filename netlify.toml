@@ -1,13 +1,15 @@
-# Netlify-Konfiguration — La Tasca Munich (Next.js 15, App Router)
-# Das offizielle Next.js-Plugin übernimmt Build-Output, Redirects (aus
-# next.config.mjs) und Header automatisch. publish bleibt ".next".
+# Netlify-Konfiguration — La Tasca Munich
+# Rein statische Website (Next.js static export → out/). KEIN @netlify/plugin-nextjs,
+# KEINE Functions/Edge Functions, keine SSR-Runtime → keine unnötigen Credits.
+# Redirects/Header kommen aus public/_redirects und public/_headers.
+#
+# Hinweis: Der eigentliche Livegang erfolgt aktuell per Netlify Drop des out/-
+# Ordners. Diese Datei greift nur, falls das Repository direkt mit Netlify
+# verbunden wird – dann wird ebenfalls statisch (out/) und ohne Functions gebaut.
 
 [build]
   command = "npm run build"
-  publish = ".next"
+  publish = "out"
 
 [build.environment]
   NODE_VERSION = "22"
-
-[[plugins]]
-  package = "@netlify/plugin-nextjs"

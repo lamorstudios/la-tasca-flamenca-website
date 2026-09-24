@@ -1,7 +1,35 @@
-# Fallback-Redirects (greifen auch bei statischem Export).
-# Bei serverseitigem Betrieb übernimmt next.config.mjs; diese Datei ist die
-# sichere Reserve. Nur noch ein Standort: Berg am Laim.
+# ============================================================================
+# Netlify _redirects — La Tasca Munich (statischer Export, KEIN SPA-Fallback)
+# Reihenfolge: erste passende Regel gewinnt. Bot-/Scanner-Schutz zuerst.
+# ============================================================================
 
+# --- Bot-/Scanner-/WordPress-Schutz -----------------------------------------
+# Offensichtliche Scanner-Pfade früh mit kleiner 410-Antwort (_blocked.html, 71 B)
+# abfangen, damit KEINE große Seite/Asset ausgeliefert wird. Echte Routen sind
+# davon nicht betroffen (kein wp-*/xmlrpc/.php im Projekt).
+/wp-admin            /_blocked.html   410
+/wp-admin/*          /_blocked.html   410
+/wp-login.php        /_blocked.html   410
+/wp-content          /_blocked.html   410
+/wp-content/*        /_blocked.html   410
+/wp-includes         /_blocked.html   410
+/wp-includes/*       /_blocked.html   410
+/wp-json             /_blocked.html   410
+/wp-json/*           /_blocked.html   410
+/wp-config.php       /_blocked.html   410
+/xmlrpc.php          /_blocked.html   410
+/wp                  /_blocked.html   410
+/wp/*                /_blocked.html   410
+/wordpress           /_blocked.html   410
+/wordpress/*         /_blocked.html   410
+/ai1ec               /_blocked.html   410
+/ai1ec/*             /_blocked.html   410
+# WordPress-typische Query-Scanner (?page_id=… / ?ai1ec=…) ebenfalls abfangen
+/*   page_id=:id     /_blocked.html   410
+/*   ai1ec=:v        /_blocked.html   410
+
+# --- Saubere 301-Weiterleitungen (Altlasten / entfernte Bereiche) -----------
+# Nur noch ein Standort: Berg am Laim.
 /berg-am-laim              /standorte/berg-am-laim   301
 /neuhausen                 /standorte/berg-am-laim   301
 /standorte/neuhausen       /standorte/berg-am-laim   301
@@ -15,3 +43,6 @@
 /about                     /ueber-uns                301
 /foodtruck                 /events-catering          301
 /franchise                 /                         301
+
+# KEIN "/* /index.html 200"-SPA-Fallback: unbekannte URLs → Netlify liefert
+# 404.html mit Status 404 (keine 200-Vollseite für Bots).

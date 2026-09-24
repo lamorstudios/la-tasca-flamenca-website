@@ -1,7 +1,21 @@
-# Cache-Header (Netlify). Bilder und gehashte Build-Assets lange cachen.
+# ============================================================================
+# Netlify _headers — La Tasca Munich
+# Cache-Header sparen Bandbreite bei wiederkehrenden Besuchern.
+# ============================================================================
 
-/images/*
-  Cache-Control: public, max-age=31536000, immutable
+# Alle Antworten: konservative Security-Header (kein Einfluss auf Darstellung)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
 
+# Gehashte Build-Assets (JS/CSS/Fonts) – unveränderlich, sehr lange cachen
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Lokale Bilder (feste Namen) – lange cachen, aber aktualisierbar (30 Tage)
+/images/*
+  Cache-Control: public, max-age=2592000
+
+# Speisekarten-PDFs – 1 Tag cachen, im Hintergrund revalidieren
+/speisekarte/*.pdf
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

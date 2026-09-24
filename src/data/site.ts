@@ -11,8 +11,8 @@ export const siteConfig = {
   legalName: 'La Tasca Munich', // TODO: vollständige Firmierung durch Betreiber bestätigen
   shortDescription:
     'Bar de Tapas & Restaurant. Authentische spanische Küche, lebendige Abende und das Gefühl, für ein paar Stunden woanders zu sein.',
-  // TODO: Produktions-Domain bestätigen. Aktuell latascaflamenca.com angenommen.
-  url: 'https://www.latascaflamenca.com',
+  // Produktions-Domain (vom Betreiber im Impressum bestätigt).
+  url: 'https://www.latascamunich.de',
   locale: 'de_DE',
   // Zentrale Kontaktdaten (Hauptstandort). Standortbezogene Daten in locations.ts.
   contactEmail: 'info@latascamunich.de',
