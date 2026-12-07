@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { X, ArrowUpRight, Phone } from 'lucide-react';
-import { primaryNav } from '@/data/site';
+import { primaryNav, siteConfig } from '@/data/site';
 import { locations } from '@/data/locations';
 import { useT } from '@/i18n/LanguageProvider';
 import type { TranslationKey } from '@/i18n/dictionaries/de';
@@ -130,9 +130,15 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
             </nav>
 
             <div className="flex flex-col gap-3 border-t border-paper/10 px-6 py-5">
-              <Link href="/reservierung" onClick={onClose} className="btn-gold w-full">
+              <a
+                href={siteConfig.dishUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={onClose}
+                className="btn-gold w-full"
+              >
                 {t('action.reserve')}
-              </Link>
+              </a>
               <div className="flex items-center justify-between">
                 <a
                   href={callHref(locations[0])}

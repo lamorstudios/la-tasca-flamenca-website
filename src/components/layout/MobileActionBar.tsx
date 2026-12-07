@@ -1,9 +1,9 @@
 'use client';
 
-import Link from 'next/link';
 import { CalendarCheck, Phone, MapPin } from 'lucide-react';
 import { useT } from '@/i18n/LanguageProvider';
 import { locations } from '@/data/locations';
+import { siteConfig } from '@/data/site';
 import { callHref } from '@/lib/links';
 
 /**
@@ -18,13 +18,15 @@ export function MobileActionBar() {
   return (
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-stone/40 bg-paper-light/95 backdrop-blur-md pb-[env(safe-area-inset-bottom)] lg:hidden">
       <div className="grid grid-cols-3">
-        <Link
-          href="/reservierung"
+        <a
+          href={siteConfig.dishUrl}
+          target="_blank"
+          rel="noopener noreferrer"
           className="flex flex-col items-center justify-center gap-0.5 py-2.5 text-ink"
         >
           <CalendarCheck className="h-5 w-5" aria-hidden />
           <span className="text-[0.7rem] font-medium">{t('sticky.reserve')}</span>
-        </Link>
+        </a>
         <a
           href={callHref(primary)}
           className="flex flex-col items-center justify-center gap-0.5 border-x border-stone/40 py-2.5 text-ink/80"

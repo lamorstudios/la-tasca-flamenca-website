@@ -92,10 +92,15 @@ export function Header() {
               <div className="hidden sm:block">
                 <LanguageSwitcher light={!solid} />
               </div>
-              <Link href="/reservierung" className="btn-primary hidden sm:inline-flex">
+              <a
+                href={siteConfig.dishUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary hidden sm:inline-flex"
+              >
                 <MapPin className="h-4 w-4" aria-hidden />
                 {t('action.reserve')}
-              </Link>
+              </a>
 
               {/* Mobile-Toggle */}
               <button

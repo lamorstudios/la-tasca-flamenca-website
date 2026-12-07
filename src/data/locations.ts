@@ -12,6 +12,8 @@
  * =========================================================================
  */
 
+import { siteConfig } from './site';
+
 export type Weekday = 'mon' | 'tue' | 'wed' | 'thu' | 'fri' | 'sat' | 'sun';
 
 export interface OpeningHour {
@@ -105,7 +107,8 @@ export const locations: Location[] = [
     phoneHref: '+498949059959',
     openingHours: [...hours(['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], '11:30', '00:00')],
     openingNote: 'TODO: Öffnungszeiten (evtl. abweichende Küchenzeiten) durch Betreiber bestätigen.',
-    reservationUrl: undefined,
+    // Direkte Online-Reservierung über das DISH-Widget (zentral in site.ts).
+    reservationUrl: siteConfig.dishUrl || undefined,
     menuUrl: undefined,
     mapsUrl:
       'https://www.google.com/maps/search/?api=1&query=La+Tasca+Munich+Atelierstra%C3%9Fe+5+M%C3%BCnchen+Werksviertel',

@@ -254,7 +254,7 @@ const de = {
   'location.faq': 'Häufige Fragen',
   'location.otherLocations': 'Weitere Standorte',
   'location.reservationText':
-    'Reserviere telefonisch oder über unser Reservierungssystem.',
+    'Reserviere direkt online über unser Reservierungssystem oder telefonisch.',
   'location.menuTodo':
     'TODO: Speisekarten-Link (PDF) für diesen Standort in locations.ts ergänzen.',
   'location.reservationTodo':
@@ -263,10 +263,10 @@ const de = {
   // FAQ (Standort, generisch – echte Fragen)
   'faq.reserve.q': 'Wie kann ich einen Tisch reservieren?',
   'faq.reserve.a':
-    'Am einfachsten telefonisch über die angegebene Nummer. Sobald ein Online-Reservierungssystem verfügbar ist, findest du hier den direkten Link.',
+    'Am einfachsten direkt online über den Button „Tisch reservieren“ – oder telefonisch über die angegebene Nummer.',
   'faq.groups.q': 'Sind größere Gruppen oder Feiern möglich?',
   'faq.groups.a':
-    'Ja. Für größere Gruppen, private Feiern und Events sprich uns gern direkt an oder nutze unser Anfrageformular.',
+    'Ja. Für größere Gruppen, private Feiern und Events sprich uns gern direkt an – telefonisch oder über unsere Event-Anfrage.',
   'faq.veggie.q': 'Gibt es vegetarische Gerichte?',
   'faq.veggie.a':
     'Ja, ein großer Teil unserer Tapas ist vegetarisch. Bei Allergien oder Unverträglichkeiten sprich uns bitte an.',

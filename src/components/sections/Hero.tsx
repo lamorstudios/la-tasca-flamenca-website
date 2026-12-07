@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
+import { siteConfig } from '@/data/site';
 import { useT } from '@/i18n/LanguageProvider';
 import { Figure } from '@/components/ui/Figure';
 
@@ -69,13 +70,18 @@ export function Hero() {
         >
           <p className="max-w-md text-fluid-base text-paper/70">{t('hero.subline')}</p>
           <div className="flex flex-none items-center gap-6">
-            <Link href="/reservierung" className="btn-gold group">
+            <a
+              href={siteConfig.dishUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gold group"
+            >
               {t('action.reserve')}
               <ArrowRight
                 className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                 aria-hidden
               />
-            </Link>
+            </a>
             <Link
               href="/standorte"
               className="link-underline text-fluid-sm font-medium text-paper-light"

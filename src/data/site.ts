@@ -19,9 +19,10 @@ export const siteConfig = {
   // WhatsApp-Nummer NUR Ziffern inkl. Ländervorwahl, z. B. '491701234567'.
   // Leer = WhatsApp-Button wird ausgeblendet (aktuell bewusst deaktiviert).
   whatsapp: '',
-  // Google-/DISH-Online-Reservierung (bereinigter Reserve-Link, ohne Tracking).
-  // Leer = Button ausgeblendet.
-  dishUrl: 'https://www.google.com/maps/reserve/v/dine/c/YqmjmO3wxL0',
+  // Direkte Online-Tischreservierung über das offizielle DISH-Reservierungs-
+  // Widget (reservation.dish.co). Ein Klick führt den Gast direkt zur Buchung –
+  // bewusst NICHT über Google. Leer = Reservierungs-Buttons ausgeblendet.
+  dishUrl: 'https://reservation.dish.co/widget/hydra-eea6b7db-8af4-4994-b7d8-fcec282e4031',
   social: {
     instagram: 'https://www.instagram.com/latascaflamenca_mallorca/', // TODO: Haupt-Instagram bestätigen
     facebook: 'https://www.facebook.com/Latascaflamenca.bardetapas/',
